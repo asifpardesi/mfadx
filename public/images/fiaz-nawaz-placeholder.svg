@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="680" viewBox="0 0 600 680" fill="none">
+  <rect width="600" height="680" rx="32" fill="#0B1F3A"/>
+  <circle cx="500" cy="110" r="140" fill="#10B981" fill-opacity="0.14"/>
+  <circle cx="100" cy="580" r="120" fill="#F5B301" fill-opacity="0.12"/>
+  <circle cx="300" cy="240" r="88" fill="#1E3A5F" stroke="#10B981" stroke-width="4"/>
+  <path d="M150 530C150 436.112 217.157 360 300 360C382.843 360 450 436.112 450 530V560H150V530Z" fill="#1E3A5F" stroke="#10B981" stroke-width="4"/>
+  <text x="300" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="48" fill="#FFFFFF">FN</text>
+  <rect x="120" y="585" width="360" height="54" rx="14" fill="#132F54"/>
+  <text x="300" y="618" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="20" fill="#F8FAFC">Fiaz Nawaz — Photo Placeholder</text>
+</svg>
