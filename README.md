@@ -9,7 +9,7 @@ Personal portfolio, service landing pages, and MDX blog for **MFADX – Fiaz Naw
 - **Framework:** Next.js (App Router, SSG + SSR)
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS v4 (`@theme` tokens in `src/app/globals.css`)
-- **Fonts:** `Poppins` (headings) + `Inter` (body) via `next/font/google`
+- **Fonts:** `Poppins` (headings) + `Inter` (body) self-hosted via `next/font/local` (`src/app/fonts/`)
 - **Blog & Case Studies:** Local MDX/Markdown files parsed via `gray-matter` + `@mdx-js/mdx`
 
 ---
