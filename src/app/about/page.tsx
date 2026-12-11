@@ -89,23 +89,14 @@ export default function AboutPage() {
 
             <div className="lg:col-span-5">
               <div className="relative mx-auto max-w-sm">
-                <div className="overflow-hidden rounded-3xl border border-slate-700 bg-navy-light p-2.5 shadow-2xl">
+                <div className="overflow-hidden rounded-3xl border border-slate-700 bg-navy-light p-3 shadow-2xl ring-1 ring-white/10">
                   <Image
                     src="/images/fiaz-office.jpg"
-                    alt="Fiaz Nawaz (MFADX) in office"
+                    alt="Fiaz Nawaz (MFADX) — Digital Marketing Strategist"
                     width={600}
                     height={750}
                     priority
                     className="h-auto w-full rounded-2xl object-cover"
-                  />
-                </div>
-                <div className="mt-4 overflow-hidden rounded-2xl border border-slate-700 bg-navy-light p-2 shadow-xl">
-                  <Image
-                    src="/images/fiaz-team-meeting.jpg"
-                    alt="Fiaz Nawaz leading a digital marketing and SEO strategy meeting"
-                    width={800}
-                    height={450}
-                    className="h-auto w-full rounded-xl object-cover"
                   />
                 </div>
               </div>

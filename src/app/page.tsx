@@ -220,33 +220,26 @@ export default function HomePage() {
           <div className="grid items-center gap-12 lg:grid-cols-12">
             {/* Multi-frame Office + Strategy Meeting Collage */}
             <ScrollReveal className="lg:col-span-6">
-              <div className="relative grid grid-cols-12 gap-4">
-                <div className="col-span-7 overflow-hidden rounded-3xl border border-slate-200 bg-surface p-2 shadow-lg dark:border-slate-800 dark:bg-darkbg">
+              <div className="relative flex gap-4">
+                {/* Large portrait — left */}
+                <div className="w-[58%] overflow-hidden rounded-3xl border border-slate-200 bg-surface p-2.5 shadow-xl dark:border-slate-700 dark:bg-darkbg">
                   <Image
                     src="/images/fiaz-headshot.jpg"
                     alt="Fiaz Nawaz — Digital Marketing Strategist and Entrepreneur"
                     width={650}
                     height={820}
-                    className="aspect-[4/5] w-full rounded-2xl object-cover transition duration-500 hover:scale-105"
+                    className="aspect-[4/5] w-full rounded-2xl object-cover object-top transition duration-500 hover:scale-105"
                   />
                 </div>
-                <div className="col-span-5 flex flex-col justify-between gap-4">
-                  <div className="overflow-hidden rounded-3xl border border-slate-200 bg-surface p-2 shadow-lg dark:border-slate-800 dark:bg-darkbg">
+                {/* Smaller portrait — right, vertically centered */}
+                <div className="flex w-[42%] items-center">
+                  <div className="overflow-hidden rounded-3xl border border-slate-200 bg-surface p-2.5 shadow-xl dark:border-slate-700 dark:bg-darkbg">
                     <Image
                       src="/images/fiaz-seated.jpg"
                       alt="Fiaz Nawaz portrait"
                       width={500}
-                      height={500}
-                      className="aspect-square w-full rounded-2xl object-cover transition duration-500 hover:scale-105"
-                    />
-                  </div>
-                  <div className="overflow-hidden rounded-3xl border border-slate-200 bg-surface p-2 shadow-lg dark:border-slate-800 dark:bg-darkbg">
-                    <Image
-                      src="/images/fiaz-team-meeting.jpg"
-                      alt="Strategy meeting with Fiaz Nawaz"
-                      width={700}
-                      height={450}
-                      className="aspect-[4/3] w-full rounded-2xl object-cover transition duration-500 hover:scale-105"
+                      height={600}
+                      className="aspect-[3/4] w-full rounded-2xl object-cover object-top transition duration-500 hover:scale-105"
                     />
                   </div>
                 </div>
